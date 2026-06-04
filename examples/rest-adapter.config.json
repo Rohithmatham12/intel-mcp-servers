@@ -1,0 +1,12 @@
+{
+  "endpoints": {
+    "jsonplaceholder": {
+      "base_url": "https://jsonplaceholder.typicode.com",
+      "allowed_methods": ["GET"],
+      "default_headers": {
+        "Accept": "application/json"
+      },
+      "timeout_seconds": 10
+    }
+  }
+}
